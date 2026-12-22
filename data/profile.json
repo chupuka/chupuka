@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "username": "chupuka",
+    "name": "chupuka",
+    "role": "Rust & Web Developer",
+    "specialization": "Rust Desktop (Windows / Win32 / egui) · Web (TypeScript / PostgreSQL)",
+    "site": "https://chupuka.github.io",
+    "github": "https://github.com/chupuka",
+    "status": "active"
+  },
+  "status": {
+    "monitor": "RUST MONITOR",
+    "class": "Systems & Web Developer",
+    "focus": "Rust desktop · Win32 / egui · Web / TypeScript",
+    "stack": ["Rust", "egui / glow", "Win32", "TypeScript", "Node.js", "PostgreSQL"],
+    "ram_budget": "RAM < 50 MB",
+    "ram_label": "< 50 MB",
+    "ram_fill": 0.68
+  },
+  "activity": {
+    "title": "Активность",
+    "window": "26 недель",
+    "weeks": 26
+  },
+  "github": {
+    "fallback": {
+      "repos": 8,
+      "stars": 0,
+      "followers": 1,
+      "commits": 149,
+      "events": 83,
+      "contributions": 11,
+      "languages": ["Rust", "TypeScript", "JavaScript", "Dart", "CSS", "PostgreSQL"],
+      "seed": 20261222
+    }
+  }
+}
